@@ -1,17 +1,17 @@
 
-### 1.User Auth
+### 1. User Auth
 
-### 2.Product Page
+### 2. Product Page
 
-### 3.checkout system
+### 3. checkout system
 
-### 4.Training Section
+### 4. Training Section
 
-### 5.reviews
+### 5. reviews
 
-### 6.Search/Filter
+### 6. Search/Filter
 
-### 7.user profile
+### 7. user profile
 
 ### bonus feature:
    - upload image
