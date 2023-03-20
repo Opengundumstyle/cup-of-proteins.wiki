@@ -13,9 +13,10 @@
 
 ### 7.user profile
 
-### bonus:
+### bonus feature:
    - upload image
    - add friends
+   - workout challenges
 
 
 
